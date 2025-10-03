@@ -249,11 +249,11 @@ footer{
 .footer-body{
     max-width: 1160px;
     margin: 0 auto;
-    color: white;
+    color: rgba(0, 0, 0, 0.593);
 }
 
 .footer-body h3{
-    color: white;
+    color: rgba(0, 0, 0, 0.571);
     font-size: 64px;
     text-align: center;
     text-transform: uppercase;
@@ -276,7 +276,8 @@ footer{
 
 .footer-body-links a{
     font-weight: 100;
-    color: white;
+    color: black;
+    font-weight: 200;
 }
 
 .footer-body-links h4{
